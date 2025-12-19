@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Database</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+ 
+</head>
+<body>
+
+  <h1>🎥 The Movie Database 🎬</h1>
+
+<section class="search">
+
+  <form id="movieSearchForm">
+    <input id="searchInput" type="text" placeholder="Search movie">
+    <button type="submit">Search Movie</button>
+  </form>
+
+  <form id="personSearchForm">
+    <input id="personInput" type="text" placeholder="Search person">
+    <button type="submit">Search Person</button>
+  </form>
+
+</section>
+
+<section class="movie-buttons">
+  <form id="topRatedForm">
+    <button type="submit" class="top-rated-btn">Top 10 Rated Movies</button>
+  </form>
+
+  <form id="popularForm">
+    <button type="submit" class="popular-btn">Top 10 Popular Movies</button>
+  </form>
+</section>
+
+<p id="error" class="error"></p>
+<div id="movies" class="grid"></div>
+
+
+  <p id="error" class="error"></p>
+<div id="movies" class="grid"></div>
+
+
+
+<!-- Network error
+
+
+<div id="networkModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>⚠️ Network Error</h2>
+    <p>Unable to connect to the internet or server.</p>
+    <button id="closeModal">Close</button>
+  </div>
+</div> -->
+
+
+</body>
+</html>
